@@ -1,0 +1,24 @@
+project:
+  type: website
+  output-dir: docs   # files in /docs will be on GitHub page
+
+website:
+  title: "Patterns & Risk in UK Road Safety Data (STATS19)"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Overview
+      - href: eda.qmd
+        text: Exploring the Data
+      - href: models.qmd
+        text: Statistical Models
+      - href: survival.qmd
+        text: Survival Analysis
+      - href: findings.qmd
+        text: Key Findings
+
+format:
+  html:
+    theme: cosmo
+    code-fold: true    # keeps code hidden by default, with option to expand and view
+    toc: true          # table of contents for easy navigation
